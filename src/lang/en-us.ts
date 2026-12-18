@@ -115,7 +115,7 @@ const enUs = {
   'playtime.lastPlayedRecently': 'Last played recently',
   'playtime.recentlyPlayed': 'Recently played',
   'playtime.lastPlayed': 'Last played',
-  'playtime.lastPlayedAgo': 'Last played {value} {unit}{plural} ago',
+  'playtime.lastPlayedAgo': '{value} {unit}{plural} ago',
   'playtime.currentlyPlaying': 'Currently playing',
   'playtime.totalPlaytime': 'Total playtime: {playtime}',
   'playtime.totalPlayed': '{playtime} played in total',

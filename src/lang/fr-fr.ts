@@ -115,7 +115,7 @@ const frFr = {
   'playtime.lastPlayedRecently': 'Joué récemment',
   'playtime.recentlyPlayed': 'Récemment joué',
   'playtime.lastPlayed': 'Dernière partie',
-  'playtime.lastPlayedAgo': 'Dernière partie il y a {value} {unit}{plural}',
+  'playtime.lastPlayedAgo': 'il y a {value} {unit}{plural}',
   'playtime.currentlyPlaying': 'En cours de jeu',
   'playtime.totalPlaytime': 'Temps de jeu total : {playtime}',
   'playtime.totalPlayed': 'Durée totale de jeu : {playtime}',
